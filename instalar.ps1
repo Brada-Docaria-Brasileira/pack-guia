@@ -1,9 +1,10 @@
-﻿# Pack de mods GUIA: tema GUIA no app, painel Navegador, gaveta de ícones, skin Noir + GUIA
+# Pack de mods GUIA: tema GUIA no app, painel Navegador, gaveta de ícones, skin Noir + GUIA
 # e os mods das barras acima do prompt. Roda uma vez por pessoa, com o Claude fechado.
-# Uso: clique direito > Executar com o PowerShell, ou:
-#   powershell -ExecutionPolicy Bypass -File instalar.ps1
-# Para testar sem mexer no seu Claude: -Destino C:\pasta\de\teste
-param([string]$Destino = (Join-Path $env:USERPROFILE '.claude'))
+# Uso (PowerShell):
+#   irm https://raw.githubusercontent.com/Brada-Docaria-Brasileira/pack-guia/main/instalar.ps1 | iex
+# Para testar sem mexer no seu Claude: $env:PACK_GUIA_DESTINO = 'C:\pasta\de\teste' antes de rodar.
+# Sem param() nem BOM: o 'irm | iex' não aceita nenhum dos dois.
+$Destino = if ($env:PACK_GUIA_DESTINO) { $env:PACK_GUIA_DESTINO } else { Join-Path $env:USERPROFILE '.claude' }
 
 $ErrorActionPreference = 'Stop'
 $Aqui = $PSScriptRoot
