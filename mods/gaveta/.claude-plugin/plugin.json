@@ -1,0 +1,1 @@
+{ "name": "gaveta", "version": "0.1.0", "description": "Recolhe as faixas dos mods acima do prompt numa linha só; um clique abre a faixa de cada mod", "types": "./types/index.d.ts" }

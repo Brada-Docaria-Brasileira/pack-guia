@@ -1,0 +1,1 @@
+{ "name": "guia-app", "version": "0.1.0", "description": "Tema GUIA no app inteiro e o painel Navegador com as sessões por bloco", "types": "./types/index.d.ts" }

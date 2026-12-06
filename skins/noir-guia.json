@@ -1,0 +1,30 @@
+{
+  "custom": {
+    "noir-guia": {
+      "name": "noir-guia",
+      "label": "Noir + GUIA",
+      "base": "noir",
+      "palette": {
+        "user": "#3fbf8a",
+        "write": "#3fbf8a",
+        "run": "#f2c335",
+        "ok": "#3fbf8a",
+        "warn": "#f2c335",
+        "surface": "#151a18",
+        "zebra": "#1c1c1c"
+      },
+      "spinner": [
+        "Guiando",
+        "Calculando",
+        "Conferindo"
+      ],
+      "done": [
+        "Guiado",
+        "Conferido"
+      ]
+    }
+  },
+  "prefs": {
+    "skin": "noir-guia"
+  }
+}
